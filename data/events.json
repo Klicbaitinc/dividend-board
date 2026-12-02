@@ -1,11 +1,27 @@
 {
- "generated_at": "2026-12-02T14:23:54+00:00",
+ "generated_at": "2026-12-02T22:55:24+00:00",
  "source": "SEC EDGAR full-text search (8-K filings)",
  "window": {
   "start": "2025-10-25",
   "end": "2026-12-02"
  },
  "events": [
+  {
+   "id": "0001104659-26-133818",
+   "ticker": "ENB",
+   "company": "ENBRIDGE INC",
+   "date": "2026-12-02",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/895728/000110465926133818/0001104659-26-133818-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/895728/000110465926133818/tm2630833d4_ex99-1.htm",
+   "form": "8-K",
+   "type": "raise",
+   "old_amount": null,
+   "new_amount": null,
+   "pct_change": 3.0,
+   "frequency": null,
+   "confidence": "medium",
+   "evidence": "Enbridge Declares 3% Dividend Increase,"
+  },
   {
    "id": "0001628280-26-076477",
    "ticker": "COKE",
@@ -8026,6 +8042,28 @@
   }
  ],
  "declarations": [
+  {
+   "amount": 0.09,
+   "frequency": "quarterly",
+   "evidence": "(NYSE:JILL) (\u201cJ.Jill\u201d or the \u201cCompany\u201d) today announced that its Board of Directors declared a quarterly cash dividend of $0.09 per share on the Company\u2019s common stock.",
+   "id": "0001193125-26-485217",
+   "ticker": "JILL",
+   "company": "J.Jill, Inc.",
+   "date": "2026-12-02",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1687932/000119312526485217/0001193125-26-485217-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1687932/000119312526485217/jill-ex99_1.htm"
+  },
+  {
+   "amount": 1.7,
+   "frequency": "quarterly",
+   "evidence": "MOLINE, IL (December 2, 2026) \u2013The Deere & Company (NYSE: DE) Board of Directors today declared a quarterly dividend of $1.70 per share payable February 8, 2027, to stockholders of record on December 31, 2026",
+   "id": "0001104659-26-133683",
+   "ticker": "DE",
+   "company": "DEERE & CO",
+   "date": "2026-12-02",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926133683/0001104659-26-133683-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926133683/de-ex99d1.htm"
+  },
   {
    "amount": 0.28,
    "frequency": "quarterly",
