@@ -1,11 +1,27 @@
 {
- "generated_at": "2026-12-02T22:55:24+00:00",
+ "generated_at": "2026-12-03T14:21:19+00:00",
  "source": "SEC EDGAR full-text search (8-K filings)",
  "window": {
   "start": "2025-10-25",
-  "end": "2026-12-02"
+  "end": "2026-12-03"
  },
  "events": [
+  {
+   "id": "0000048465-26-000069",
+   "ticker": "HRL",
+   "company": "HORMEL FOODS CORP /DE/",
+   "date": "2026-12-03",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000069/0000048465-26-000069-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000069/hrlearningsrelease2026q4.htm",
+   "form": "8-K",
+   "type": "raise",
+   "old_amount": null,
+   "new_amount": 1.18,
+   "pct_change": 1.0,
+   "frequency": "quarterly",
+   "confidence": "medium",
+   "evidence": "\u201cWe recently announced a 1% increase in our quarterly dividend, bringing the annualized rate to $1.18 per share,\u201d said Ghingo."
+  },
   {
    "id": "0001104659-26-133818",
    "ticker": "ENB",
@@ -8042,6 +8058,28 @@
   }
  ],
  "declarations": [
+  {
+   "amount": 0.37,
+   "frequency": null,
+   "evidence": "Subsequent to quarter end, on December 1, 2026, the Company's Board of Directors declared a cash dividend of $0.37 per share of the Company's common stock payable on January 27, 2027 to stockholders of record on January 13, 2027.",
+   "id": "0001571123-26-000154",
+   "ticker": "SAIC",
+   "company": "Science Applications International Corp",
+   "date": "2026-12-03",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1571123/000157112326000154/0001571123-26-000154-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1571123/000157112326000154/saic12032026ex991earningsr.htm"
+  },
+  {
+   "amount": 0.59,
+   "frequency": "quarterly",
+   "evidence": "Company's Board of Directors declared a quarterly cash dividend of $0.59 per share on the Company's common stock, payable on or",
+   "id": "0001104659-26-134075",
+   "ticker": "DG",
+   "company": "DOLLAR GENERAL CORP",
+   "date": "2026-12-03",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/0001104659-26-134075-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/tm2630604d1_ex99.htm"
+  },
   {
    "amount": 0.09,
    "frequency": "quarterly",
