@@ -49,7 +49,7 @@
 <aside class="card offer" aria-label="Affiliate offer: {{ offer.name }}">
   <h2 class="offer-title">{{ offer.headline }}</h2>
   <p>{{ offer.body }}</p>
-  <p class="offer-actions"><a class="btn" href="{{ offer_href(offer.links.signup, placement) }}" rel="sponsored nofollow noopener" target="_blank">{{ offer.button }}</a></p>
+  <p class="offer-actions"><a class="btn" href="{{ offer_href(offer.links.signup, placement) }}" rel="sponsored nofollow noopener" target="_blank">{{ offer.button }}</a>{% if offer.note %} <span class="offer-note">{{ offer.note }}</span>{% endif %}</p>
   <p class="offer-disclosure">{{ offer.disclosure }}</p>
 </aside>
 {% endmacro %}

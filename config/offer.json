@@ -2,11 +2,12 @@
   "name": "Stock Rover",
   "headline": "Research dividend stocks free for 14 days",
   "body": "Screen dividend growth, payout ratios and yields with Stock Rover.",
-  "button": "Start free trial",
+  "button": "Explore Stock Rover Free",
   "disclosure": "Affiliate link: we may earn a commission if you sign up, at no cost to you.",
   "sa_author": "klicbaitinc",
   "utm_source": "site",
   "links": {
-    "signup": "https://www.stockrover.com/plans/free/register/"
-  }
+    "signup": "https://www.stockrover.com/reports/"
+  },
+  "note": "14-day free trial. No credit card required."
 }

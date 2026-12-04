@@ -106,7 +106,7 @@ def write(path, html):
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(html)
 
-SPONSOR_BASE = "https://www.stockrover.com/plans/free/register/?sa_author=klicbaitinc&utm_source=site&utm_content="
+SPONSOR_BASE = "https://www.stockrover.com/reports/?sa_author=klicbaitinc&utm_source=site&utm_content="
 SPONSOR_FORBIDDEN = ("buy", "sell", "grade", "rating", "outperform", "underperform")
 
 def assert_sponsor(rel_path, utm_content, offer):
@@ -122,11 +122,11 @@ def assert_sponsor(rel_path, utm_content, offer):
         problems.append(f"expected exactly one link {expected}, builder produced {href}")
     if 'rel="sponsored nofollow noopener"' not in html or 'target="_blank"' not in html:
         problems.append("sponsor link missing rel or target")
-    for bit in (offer["headline"], offer["body"], offer["button"], offer["disclosure"]):
+    for bit in (offer["headline"], offer["body"], offer["button"], offer.get("note", ""), offer["disclosure"]):
         if bit not in html:
             problems.append("missing copy: " + bit)
     if aside and not re.search(
-        r'class="offer-actions"><a class="btn" href="[^"]+" rel="sponsored nofollow noopener" target="_blank">[^<]+</a></p>\s*<p class="offer-disclosure">',
+        r'class="offer-actions"><a class="btn" href="[^"]+" rel="sponsored nofollow noopener" target="_blank">[^<]+</a>(?: <span class="offer-note">[^<]*</span>)?</p>\s*<p class="offer-disclosure">',
         aside.group(0),
     ):
         problems.append("disclosure is not directly under the button")

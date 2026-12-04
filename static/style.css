@@ -75,3 +75,4 @@ table.events{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nu
 @media (max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}.side-col{position:static}.stats{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:600px){.chips{width:100%;min-width:0}.table-tools>*{max-width:100%}.chip{padding:5px 10px}.events .co{max-width:120px}main{padding:18px 14px 32px}.wrap{padding:0 14px}.search{min-width:0;width:100%}
 .events .col-old{display:none}.co{max-width:140px}.events td,.events th{padding:9px 8px}}
+.offer .offer-note{display:block;margin-top:6px;font-size:.85em;color:#555}
