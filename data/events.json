@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03T14:21:19+00:00",
+ "generated_at": "2026-12-04T14:28:11+00:00",
  "source": "SEC EDGAR full-text search (8-K filings)",
  "window": {
   "start": "2025-10-25",
-  "end": "2026-12-03"
+  "end": "2026-12-04"
  },
  "events": [
   {
@@ -8070,6 +8070,28 @@
    "document_url": "https://www.sec.gov/Archives/edgar/data/1571123/000157112326000154/saic12032026ex991earningsr.htm"
   },
   {
+   "amount": 0.08,
+   "frequency": "quarterly",
+   "evidence": "HOUSTON, Dec. 03, 2026 (GLOBE NEWSWIRE) -- Quanex Building Products Corporation (NYSE:NX) (\u201cQuanex\u201d or the \u201cCompany\u201d) today announced that its Board of Directors declared a quarterly cash dividend of $0.08 per share on the Company\u2019s common stock, payable December 30, 2026, to shareholders of record on December 15, 2026",
+   "id": "0001171843-26-007892",
+   "ticker": "NX",
+   "company": "Quanex Building Products CORP",
+   "date": "2026-12-03",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1423221/000117184326007892/0001171843-26-007892-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1423221/000117184326007892/exh_991.htm"
+  },
+  {
+   "amount": 0.12,
+   "frequency": "quarterly",
+   "evidence": "(NYSE: HLIO) (\u201cHelios\u201d or the \u201cCompany\u201d), a global leader in highly engineered motion control and electronic controls technology, announced that its Board of Directors declared a quarterly cash dividend of $0.12 per common share.",
+   "id": "0001193125-26-486210",
+   "ticker": "HLIO",
+   "company": "HELIOS TECHNOLOGIES, INC.",
+   "date": "2026-12-03",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1024795/000119312526486210/0001193125-26-486210-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1024795/000119312526486210/hlio-ex99_1.htm"
+  },
+  {
    "amount": 0.59,
    "frequency": "quarterly",
    "evidence": "Company's Board of Directors declared a quarterly cash dividend of $0.59 per share on the Company's common stock, payable on or",
@@ -8079,6 +8101,17 @@
    "date": "2026-12-03",
    "filing_url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/0001104659-26-134075-index.htm",
    "document_url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/tm2630604d1_ex99.htm"
+  },
+  {
+   "amount": 0.13,
+   "frequency": "quarterly",
+   "evidence": "Concrete Pumping Holdings Declares Quarterly Dividend of $0.13 Per Share",
+   "id": "0001437749-26-038822",
+   "ticker": "BBCP",
+   "company": "Concrete Pumping Holdings, Inc.",
+   "date": "2026-12-03",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1703956/000143774926038822/0001437749-26-038822-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1703956/000143774926038822/ex_1052698.htm"
   },
   {
    "amount": 0.09,
