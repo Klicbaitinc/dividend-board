@@ -11,7 +11,7 @@ import datetime as dt, json, os, re, shutil
 from html import escape
 from collections import defaultdict
 from pathlib import Path
-from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+from urllib.parse import urlencode, urlsplit, urlunsplit
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -34,31 +34,20 @@ PUBLIC = SITE_URL + BASE
 SITE_NAME = "Dividend Raise & Cut Board"
 OFFER_PATH = ROOT / "config" / "offer.json"
 
+# The co-branded research reports page. sa_author is the affiliate id; no other query params.
+EXACT_SPONSOR_HREF = "https://www.stockrover.com/reports/?sa_author=klicbaitinc"
+
 def load_offer():
     offer = json.loads(OFFER_PATH.read_text())
-    missing = [k for k in ("name", "headline", "body", "button", "disclosure", "sa_author", "utm_source", "links") if k not in offer]
+    missing = [k for k in ("name", "headline", "body", "button", "note", "disclosure", "sa_author", "links") if k not in offer]
     if missing or "signup" not in offer.get("links", {}):
         raise SystemExit(f"config/offer.json is missing fields: {', '.join(missing) or 'links.signup'}")
     return offer
 
-def offer_href(url, placement, offer):
-    """Append tracking params. sa_author stays on every link; utm_content names the placement."""
+def offer_href(url, offer):
+    """Stock Rover CTA. Keep the configured path and set only sa_author."""
     parts = urlsplit(url)
-    query = []
-    seen_author = False
-    for key, value in parse_qsl(parts.query, keep_blank_values=True):
-        if key in ("utm_source", "utm_content"):
-            continue
-        if key == "sa_author":
-            query.append((key, offer["sa_author"]))
-            seen_author = True
-        else:
-            query.append((key, value))
-    if not seen_author:
-        query.append(("sa_author", offer["sa_author"]))
-    query.append(("utm_source", offer["utm_source"]))
-    query.append(("utm_content", placement))
-    return urlunsplit(parts._replace(query=urlencode(query)))
+    return urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode([("sa_author", offer["sa_author"])]), ""))
 
 env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["html", "xml"]))
 
@@ -106,30 +95,35 @@ def write(path, html):
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(html)
 
-SPONSOR_BASE = "https://www.stockrover.com/reports/?sa_author=klicbaitinc&utm_source=site&utm_content="
 SPONSOR_FORBIDDEN = ("buy", "sell", "grade", "rating", "outperform", "underperform")
 
-def assert_sponsor(rel_path, utm_content, offer):
-    """The homepage and every stock page get one Stock Rover box, with that page's tracking."""
+def assert_sponsor(rel_path, offer):
+    """The homepage and every stock page get one Stock Rover box pointing at the reports page."""
     html = (OUT / rel_path).read_text()
-    expected = SPONSOR_BASE + utm_content
-    href = offer_href(offer["links"]["signup"], utm_content, offer)
+    href = offer_href(offer["links"]["signup"], offer)
     aside = re.search(r'<aside class="card offer"[\s\S]*?</aside>', html)
     problems = []
     if html.count('class="card offer"') != 1 or not aside:
         problems.append(f"expected 1 sponsor box, found {html.count('class=\"card offer\"')}")
-    if href != expected or escape(expected, quote=True) not in html or html.count("stockrover.com") != 1:
-        problems.append(f"expected exactly one link {expected}, builder produced {href}")
+    escaped = escape(EXACT_SPONSOR_HREF, quote=True)
+    if href != EXACT_SPONSOR_HREF or escaped not in html or html.count("stockrover.com") != 1:
+        problems.append(f"expected exactly one link {EXACT_SPONSOR_HREF}, builder produced {href}")
     if 'rel="sponsored nofollow noopener"' not in html or 'target="_blank"' not in html:
         problems.append("sponsor link missing rel or target")
-    for bit in (offer["headline"], offer["body"], offer["button"], offer.get("note", ""), offer["disclosure"]):
+    for bit in (offer["headline"], offer["body"], offer["button"], offer["note"], offer["disclosure"]):
         if bit not in html:
             problems.append("missing copy: " + bit)
     if aside and not re.search(
-        r'class="offer-actions"><a class="btn" href="[^"]+" rel="sponsored nofollow noopener" target="_blank">[^<]+</a>(?: <span class="offer-note">[^<]*</span>)?</p>\s*<p class="offer-disclosure">',
+        r'class="offer-actions"><a class="btn" href="'
+        + re.escape(escaped)
+        + r'" rel="sponsored nofollow noopener" target="_blank">'
+        + re.escape(offer["button"])
+        + r'</a> <span class="offer-note">'
+        + re.escape(offer["note"])
+        + r'</span></p>\s*<p class="offer-disclosure">',
         aside.group(0),
     ):
-        problems.append("disclosure is not directly under the button")
+        problems.append("trial note is not directly under the button")
     if aside:
         text = re.sub(r"<[^>]+>", " ", aside.group(0))
         for word in SPONSOR_FORBIDDEN:
@@ -137,6 +131,23 @@ def assert_sponsor(rel_path, utm_content, offer):
                 problems.append("disallowed language: " + word)
     if problems:
         raise SystemExit(f"{rel_path}: " + "; ".join(problems))
+
+def assert_no_legacy_sponsor():
+    """No built page may keep the signup form, the old button label, or a different Stock Rover URL."""
+    problems = []
+    for path in sorted(OUT.rglob("*.html")):
+        html = path.read_text()
+        rel = str(path.relative_to(OUT))
+        if "plans/free/register" in html:
+            problems.append(f"{rel}: old signup link")
+        if "Start free trial" in html:
+            problems.append(f"{rel}: old button text")
+        for raw in re.findall(r"https://www\.stockrover\.com[^\"'\s<]*", html):
+            url = raw.replace("&amp;", "&")
+            if url != EXACT_SPONSOR_HREF:
+                problems.append(f"{rel}: {url}")
+    if problems:
+        raise SystemExit("Stock Rover CTA check failed:\n" + "\n".join(problems))
 
 def main():
     data = json.loads((ROOT / "data" / "events.json").read_text())
@@ -173,7 +184,7 @@ def main():
             tickers[d["ticker"]]["decls"].append(d)
 
     offer = load_offer()
-    env.globals["offer_href"] = lambda url, placement, offer=offer: offer_href(url, placement, offer)
+    env.globals["offer_href"] = lambda url, offer=offer: offer_href(url, offer)
     common = dict(base=BASE, site_url=SITE_URL, public_url=PUBLIC, site_name=SITE_NAME,
                   generated=data["generated_at"], window=data["window"], year=today.year, offer=offer)
     pages = []
@@ -189,7 +200,7 @@ def main():
         canonical="/", this_week=dict(key=this_week, start=mon, end=sun, events=tw["events"] if tw else []),
         recent=recent, total=len(events), n_tickers=len(tickers),
         totals={t: sum(1 for e in events if e["type"] == t) for t in LABEL}))
-    assert_sponsor("index.html", "home", offer)
+    assert_sponsor("index.html", offer)
     sponsor_pages = 1
     pages.append(("/", today))
 
@@ -219,7 +230,7 @@ def main():
             description=(f"{t['company']} ({tk}) dividend changes from SEC filings: latest was a {latest['label'].lower()} "
                          f"on {nice_date(latest['date'])}." ),
             canonical=f"/stock/{tk}/", tk=tk, company=t["company"], events=es, decls=ds, cuts=cuts, latest=latest))
-        assert_sponsor(f"stock/{tk}/index.html", f"stock_{tk}", offer)
+        assert_sponsor(f"stock/{tk}/index.html", offer)
         sponsor_pages += 1
         pages.append((f"/stock/{tk}/", dt.date.fromisoformat(latest["date"])))
     write("stocks/index.html", env.get_template("stocks.html").render(
@@ -253,8 +264,10 @@ def main():
     # on every build so the daily refresh still publishes it at the site root.
     verify_name = "googled3f97a2fd3c33754.html"
     shutil.copyfile(ROOT / verify_name, OUT / verify_name)
+    assert_no_legacy_sponsor()
     print(f"Built {len(pages)} pages, {len(tickers)} stock pages, {len(week_list)} weeks -> {OUT}")
     print(f"Sponsor box on {sponsor_pages} pages (1 homepage + {sponsor_pages - 1} stock pages)")
+    print(f"Every Stock Rover button -> {EXACT_SPONSOR_HREF}")
 
 if __name__ == "__main__":
     main()

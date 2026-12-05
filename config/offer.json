@@ -5,9 +5,8 @@
   "button": "Explore Stock Rover Free",
   "disclosure": "Affiliate link: we may earn a commission if you sign up, at no cost to you.",
   "sa_author": "klicbaitinc",
-  "utm_source": "site",
   "links": {
-    "signup": "https://www.stockrover.com/reports/"
+    "signup": "https://www.stockrover.com/reports/?sa_author=klicbaitinc"
   },
   "note": "14-day free trial. No credit card required."
 }
