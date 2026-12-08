@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T11:58:37+00:00",
+ "generated_at": "2026-12-08T14:26:09+00:00",
  "source": "SEC EDGAR full-text search (8-K filings)",
  "window": {
   "start": "2025-10-25",
@@ -8092,6 +8092,17 @@
   }
  ],
  "declarations": [
+  {
+   "amount": 0.3,
+   "frequency": "quarterly",
+   "evidence": "Today the Company announced that its Board of Directors (\u201cthe Board\u201d) has declared a quarterly cash dividend of $0.30 per share of common stock, payable on Friday, January 8, 2027, to stockholders of record as of Friday, December 18, 2026",
+   "id": "0001628280-26-077802",
+   "ticker": "SUNB",
+   "company": "Sunbelt Rentals Holdings, Inc.",
+   "date": "2026-12-08",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/2083785/000162828026077802/0001628280-26-077802-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/2083785/000162828026077802/sunbeltpressrelease-q2fy27.htm"
+  },
   {
    "amount": 0.025,
    "frequency": "quarterly",
