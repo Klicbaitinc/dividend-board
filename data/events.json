@@ -1,11 +1,27 @@
 {
- "generated_at": "2026-12-07T14:28:55+00:00",
+ "generated_at": "2026-12-08T11:58:37+00:00",
  "source": "SEC EDGAR full-text search (8-K filings)",
  "window": {
   "start": "2025-10-25",
-  "end": "2026-12-07"
+  "end": "2026-12-08"
  },
  "events": [
+  {
+   "id": "0000059478-26-000127",
+   "ticker": "LLY",
+   "company": "ELI LILLY & Co",
+   "date": "2026-12-07",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/0000059478-26-000127-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm",
+   "form": "8-K",
+   "type": "raise",
+   "old_amount": 1.73,
+   "new_amount": 1.99,
+   "pct_change": 15.03,
+   "frequency": "quarterly",
+   "confidence": "high",
+   "evidence": "On December 7, 2026, Eli Lilly and Company (the \"Company\") declared a quarterly cash dividend for the first quarter of 2027 of $1.99 per share on the Company's outstanding common stock, an increase of 15 percent from the prior quarterly dividend of $1.73 per share."
+  },
   {
    "id": "0001289419-26-000060",
    "ticker": "MORN",
@@ -8076,6 +8092,83 @@
   }
  ],
  "declarations": [
+  {
+   "amount": 0.025,
+   "frequency": "quarterly",
+   "evidence": "Board Declares Quarterly Cash Dividend of $0.025 per Share, Payable January 8, 2027 to Shareholders of Record as of December 18, 2026",
+   "id": "0001628280-26-077670",
+   "ticker": "VIRC",
+   "company": "VIRCO MFG CORPORATION",
+   "date": "2026-12-07",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077670/0001628280-26-077670-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077670/exhibit991q310312026pressr.htm"
+  },
+  {
+   "amount": 0.6,
+   "frequency": "quarterly",
+   "evidence": "(the \u201cCompany\u201d) issued a press release (the \u201cPress Release\u201d) announcing that the Board of Directors had declared a quarterly dividend of $0.60 per share for each outstanding share of common stock of the Company.",
+   "id": "0000720005-26-000091",
+   "ticker": "RJF",
+   "company": "RAYMOND JAMES FINANCIAL INC",
+   "date": "2026-12-07",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/720005/000072000526000091/0000720005-26-000091-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/720005/000072000526000091/rjf-20261202.htm"
+  },
+  {
+   "amount": 0.55,
+   "frequency": null,
+   "evidence": "LOS ANGELES, December 7, 2026 \u2013 Korn Ferry (NYSE:KFY), a global consulting firm, today announced its Board of Directors has declared a cash dividend of $0.55 per share that will be payable on January 15, 2027 to shareholders of record on December 18, 2026",
+   "id": "0000056679-26-000039",
+   "ticker": "KFY",
+   "company": "KORN FERRY",
+   "date": "2026-12-07",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/56679/000005667926000039/0000056679-26-000039-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/56679/000005667926000039/kfy-20261031xex991q2fy27di.htm"
+  },
+  {
+   "amount": 0.115,
+   "frequency": "quarterly",
+   "evidence": "MARTINSVILLE, Va., Dec. 07, 2026 (GLOBE NEWSWIRE) -- Hooker Furnishings Corporation (Nasdaq-GS: HOFT) announced that on December 7, 2026, its board of directors declared a quarterly cash dividend of $0.115 per share, payable on December 30, 2026, to shareholders of record on December 18, 2026",
+   "id": "0001171843-26-007945",
+   "ticker": "HOFT",
+   "company": "HOOKER FURNISHINGS Corp",
+   "date": "2026-12-07",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1077688/000117184326007945/0001171843-26-007945-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1077688/000117184326007945/exh_991.htm"
+  },
+  {
+   "amount": 0.33,
+   "frequency": "quarterly",
+   "evidence": "(NYSE: EPRT; the \u201cCompany\u201d) announced today that its Board of Directors declared a quarterly cash dividend of $0.33 per share of common stock for the fourth quarter of 2026.",
+   "id": "0001728951-26-000083",
+   "ticker": "EPRT",
+   "company": "ESSENTIAL PROPERTIES REALTY TRUST, INC.",
+   "date": "2026-12-07",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1728951/000172895126000083/0001728951-26-000083-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1728951/000172895126000083/ex991-dividendq42026.htm"
+  },
+  {
+   "amount": 0.13,
+   "frequency": "monthly",
+   "evidence": "(NYSE: EFC) (\"we\") today announced that its Board of Directors has declared the following: (i) a monthly dividend of $0.13 per share of common stock, payable on January 29, 2027 to common stockholders of record as of December 31, 2026;",
+   "id": "0001628280-26-077721",
+   "ticker": "EFC",
+   "company": "Ellington Financial Inc.",
+   "date": "2026-12-07",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1411342/000162828026077721/0001628280-26-077721-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1411342/000162828026077721/efc-exx1226dividendrelease.htm"
+  },
+  {
+   "amount": 0.17,
+   "frequency": "quarterly",
+   "evidence": "(NYSE: BHE) today announced that its Board of Directors declared a quarterly dividend of $0.17 per share, payable on January 12, 2027, to shareholders of record at the close of business on December 31, 2026",
+   "id": "0001193125-26-489836",
+   "ticker": "BHE",
+   "company": "BENCHMARK ELECTRONICS INC",
+   "date": "2026-12-07",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/863436/000119312526489836/0001193125-26-489836-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/863436/000119312526489836/bhe-ex99_1.htm"
+  },
   {
    "amount": 0.34,
    "frequency": "quarterly",
