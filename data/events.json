@@ -1,11 +1,29 @@
 {
- "generated_at": "2026-12-08T14:26:09+00:00",
+ "generated_at": "2026-12-09T14:23:51+00:00",
  "source": "SEC EDGAR full-text search (8-K filings)",
  "window": {
   "start": "2025-10-25",
-  "end": "2026-12-08"
+  "end": "2026-12-09"
  },
  "events": [
+  {
+   "id": "0001193125-26-491101",
+   "ticker": "LSTR",
+   "company": "LANDSTAR SYSTEM INC",
+   "date": "2026-12-08",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/853816/000119312526491101/0001193125-26-491101-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/853816/000119312526491101/d63324dex991.htm",
+   "form": "8-K",
+   "type": "raise",
+   "old_amount": 0.44,
+   "new_amount": 0.5,
+   "pct_change": 13.64,
+   "frequency": "quarterly",
+   "confidence": "medium",
+   "evidence": "The $0.50 per share dividend is 14% higher than the regular quarterly dividend declared after each of the prior two quarters",
+   "previous_filing_url": "https://www.sec.gov/Archives/edgar/data/853816/000119312526434270/0001193125-26-434270-index.htm",
+   "amount_note": "old amount from previous declaration filed 2026-10-27"
+  },
   {
    "id": "0000059478-26-000127",
    "ticker": "LLY",
@@ -8093,6 +8111,17 @@
  ],
  "declarations": [
   {
+   "amount": 0.09,
+   "frequency": null,
+   "evidence": "Following the end of the third quarter of fiscal 2026, on December 2, 2026, the Board declared a cash dividend of $0.09 per share, payable on January 6, 2027 to stockholders of record of issued and outstanding shares of the Company\u2019s common stock as of December 23, 2026",
+   "id": "0001193125-26-491533",
+   "ticker": "JILL",
+   "company": "J.Jill, Inc.",
+   "date": "2026-12-09",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1687932/000119312526491533/0001193125-26-491533-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1687932/000119312526491533/jill-ex99_1.htm"
+  },
+  {
    "amount": 0.3,
    "frequency": "quarterly",
    "evidence": "Today the Company announced that its Board of Directors (\u201cthe Board\u201d) has declared a quarterly cash dividend of $0.30 per share of common stock, payable on Friday, January 8, 2027, to stockholders of record as of Friday, December 18, 2026",
@@ -8102,6 +8131,28 @@
    "date": "2026-12-08",
    "filing_url": "https://www.sec.gov/Archives/edgar/data/2083785/000162828026077802/0001628280-26-077802-index.htm",
    "document_url": "https://www.sec.gov/Archives/edgar/data/2083785/000162828026077802/sunbeltpressrelease-q2fy27.htm"
+  },
+  {
+   "amount": 0.5,
+   "frequency": "quarterly",
+   "evidence": "declared a regular quarterly dividend of $0.50 per share,",
+   "id": "0001193125-26-491101",
+   "ticker": "LSTR",
+   "company": "LANDSTAR SYSTEM INC",
+   "date": "2026-12-08",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/853816/000119312526491101/0001193125-26-491101-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/853816/000119312526491101/d63324dex991.htm"
+  },
+  {
+   "amount": 0.08,
+   "frequency": "quarterly",
+   "evidence": "During the quarter, the Board of Directors declared a quarterly cash dividend of $0.08 per share which was paid on October 29, 2026 to shareholders of record as of October 14, 2026",
+   "id": "0001634117-26-000124",
+   "ticker": "BNED",
+   "company": "Barnes & Noble Education, Inc.",
+   "date": "2026-12-08",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1634117/000163411726000124/0001634117-26-000124-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1634117/000163411726000124/exhibit991-fy27ytdq2earnin.htm"
   },
   {
    "amount": 0.025,
