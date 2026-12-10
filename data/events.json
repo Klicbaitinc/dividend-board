@@ -1,11 +1,27 @@
 {
- "generated_at": "2026-12-09T14:23:51+00:00",
+ "generated_at": "2026-12-10T14:24:24+00:00",
  "source": "SEC EDGAR full-text search (8-K filings)",
  "window": {
   "start": "2025-10-25",
-  "end": "2026-12-09"
+  "end": "2026-12-10"
  },
  "events": [
+  {
+   "id": "0000350894-26-000065",
+   "ticker": "SEIC",
+   "company": "SEI INVESTMENTS CO",
+   "date": "2026-12-09",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/350894/000035089426000065/0000350894-26-000065-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/350894/000035089426000065/ex991seic_dividendx12826.htm",
+   "form": "8-K",
+   "type": "raise",
+   "old_amount": null,
+   "new_amount": 0.56,
+   "pct_change": null,
+   "frequency": "semi-annual",
+   "confidence": "medium",
+   "evidence": "\u00a9 2026 SEI\u00ae 1 Investor Contact: Media Contact: Brad Burke Alicia Rudd SEI SEI +1 610-676-5350 +1 610-676-3887 bburke2@seic.com arudd@seic.com Pages: 1 FOR IMMEDIATE RELEASE SEI Declares Dividend of $0.56 per Share OAKS, Pa., Dec. 8, 2026 \u2013 The Board of Directors of SEI Investments Company (NASDAQ: SEIC) on Dec. 8, 2026 declared a regular semi-annual dividend of $0.56 per share, an increase from the prior semi- annual dividend of $0.52."
+  },
   {
    "id": "0001193125-26-491101",
    "ticker": "LSTR",
@@ -8111,6 +8127,61 @@
  ],
  "declarations": [
   {
+   "amount": 0.15,
+   "frequency": "quarterly",
+   "evidence": "today announced that its Board of Directors has declared a quarterly dividend of $0.15 per share, or $0.60 per share on an annualized",
+   "id": "0001493152-26-056101",
+   "ticker": "TGLS",
+   "company": "Tecnoglass Holdings Inc.",
+   "date": "2026-12-10",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1534675/000149315226056101/0001493152-26-056101-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1534675/000149315226056101/ex99-1.htm"
+  },
+  {
+   "amount": 0.56,
+   "frequency": "semi-annual",
+   "evidence": "\u00a9 2026 SEI\u00ae 1 Investor Contact: Media Contact: Brad Burke Alicia Rudd SEI SEI +1 610-676-5350 +1 610-676-3887 bburke2@seic.com arudd@seic.com Pages: 1 FOR IMMEDIATE RELEASE SEI Declares Dividend of $0.56 per Share OAKS, Pa., Dec. 8, 2026 \u2013 The Board of Directors of SEI Investments Company (NASDAQ: SEIC) on Dec. 8, 2026 declared a regular semi-annual dividend of $0.56 per share, an increase from th",
+   "id": "0000350894-26-000065",
+   "ticker": "SEIC",
+   "company": "SEI INVESTMENTS CO",
+   "date": "2026-12-09",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/350894/000035089426000065/0000350894-26-000065-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/350894/000035089426000065/ex991seic_dividendx12826.htm"
+  },
+  {
+   "amount": 0.7,
+   "frequency": "quarterly",
+   "evidence": "The Board of Directors declared a quarterly cash dividend of $0.70 per share.",
+   "id": "0000075288-26-000106",
+   "ticker": "OXM",
+   "company": "OXFORD INDUSTRIES INC",
+   "date": "2026-12-09",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/0000075288-26-000106-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/oxm-12092026xexx991.htm"
+  },
+  {
+   "amount": 2.22,
+   "frequency": "quarterly",
+   "evidence": "The Company declared a quarterly cash dividend of $2.22 per share of Vail Resorts' common stock that will be payable on January 12, 2027 to shareholders of record as of December 30, 2026",
+   "id": "0000812011-26-000180",
+   "ticker": "MTN",
+   "company": "VAIL RESORTS INC",
+   "date": "2026-12-09",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000180/0000812011-26-000180-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000180/a20261031pressrelease.htm"
+  },
+  {
+   "amount": 0.23,
+   "frequency": "quarterly",
+   "evidence": "FRISCO, TX and BURLINGTON, MA (December 9, 2026) \u2013 Keurig Dr Pepper (NASDAQ: KDP) announced today that its Board of Directors has declared a regular quarterly cash dividend of $0.23 per share, payable in U.S. dollars, on the Company's common stock.",
+   "id": "0001418135-26-000071",
+   "ticker": "KDP",
+   "company": "Keurig Dr Pepper Inc.",
+   "date": "2026-12-09",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1418135/000141813526000071/0001418135-26-000071-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1418135/000141813526000071/exhibit991keurigdrpepperde.htm"
+  },
+  {
    "amount": 0.09,
    "frequency": null,
    "evidence": "Following the end of the third quarter of fiscal 2026, on December 2, 2026, the Board declared a cash dividend of $0.09 per share, payable on January 6, 2027 to stockholders of record of issued and outstanding shares of the Company\u2019s common stock as of December 23, 2026",
@@ -8120,6 +8191,28 @@
    "date": "2026-12-09",
    "filing_url": "https://www.sec.gov/Archives/edgar/data/1687932/000119312526491533/0001193125-26-491533-index.htm",
    "document_url": "https://www.sec.gov/Archives/edgar/data/1687932/000119312526491533/jill-ex99_1.htm"
+  },
+  {
+   "amount": 0.25,
+   "frequency": "quarterly",
+   "evidence": "(the \" Company \"), at a Board of Directors meeting held on December 9, 2026, declared a quarterly cash dividend of $0.25 per share on the Company's common stock, payable on February 26, 2027, to stockholders of record at the close of business February 12, 2027",
+   "id": "0000046765-26-000066",
+   "ticker": "HP",
+   "company": "Helmerich & Payne, Inc.",
+   "date": "2026-12-09",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/46765/000004676526000066/0000046765-26-000066-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/46765/000004676526000066/hp-20261209.htm"
+  },
+  {
+   "amount": 0.25,
+   "frequency": "quarterly",
+   "evidence": "(NYSE: BRT) announced today that its Board of Directors declared a quarterly dividend of $0.25 per share.",
+   "id": "0000014846-26-000052",
+   "ticker": "BRT",
+   "company": "BRT Apartments Corp.",
+   "date": "2026-12-09",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/14846/000001484626000052/0000014846-26-000052-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/14846/000001484626000052/exhibit991december2026.htm"
   },
   {
    "amount": 0.3,
