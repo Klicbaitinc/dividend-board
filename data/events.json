@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10T15:32:38+00:00",
+ "generated_at": "2026-12-11T16:40:31+00:00",
  "source": "SEC EDGAR full-text search (8-K filings)",
  "window": {
   "start": "2025-10-25",
-  "end": "2026-12-10"
+  "end": "2026-12-11"
  },
  "events": [
   {
@@ -8127,6 +8127,28 @@
  ],
  "declarations": [
   {
+   "amount": 0.16,
+   "frequency": "monthly",
+   "evidence": "On December 11, 2026, the Board declared a monthly common stock cash dividend of $0.16 per share for January 2027 (the \u201cJanuary 2027 Dividend\u201d).",
+   "id": "0001628280-26-078520",
+   "ticker": "XRN",
+   "company": "Chiron Real Estate Inc.",
+   "date": "2026-12-11",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026078520/0001628280-26-078520-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026078520/exhibit991.htm"
+  },
+  {
+   "amount": 0.55,
+   "frequency": "quarterly",
+   "evidence": "(NYSE:ZTS) has declared a dividend of $0.55 per share for the first quarter of 2027, an increase of 3.8% from the quarterly dividend rate paid in 2026.",
+   "id": "0001555280-26-000052",
+   "ticker": "ZTS",
+   "company": "Zoetis Inc.",
+   "date": "2026-12-10",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1555280/000155528026000052/0001555280-26-000052-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1555280/000155528026000052/exhibit9911q2027dividendpr.htm"
+  },
+  {
    "amount": 0.15,
    "frequency": "quarterly",
    "evidence": "today announced that its Board of Directors has declared a quarterly dividend of $0.15 per share, or $0.60 per share on an annualized",
@@ -8136,6 +8158,50 @@
    "date": "2026-12-10",
    "filing_url": "https://www.sec.gov/Archives/edgar/data/1534675/000149315226056101/0001493152-26-056101-index.htm",
    "document_url": "https://www.sec.gov/Archives/edgar/data/1534675/000149315226056101/ex99-1.htm"
+  },
+  {
+   "amount": 1.6,
+   "frequency": "quarterly",
+   "evidence": "Declares Regular Quarterly Dividend of $1.60 Per Share",
+   "id": "0001628280-26-078322",
+   "ticker": "PM",
+   "company": "Philip Morris International Inc.",
+   "date": "2026-12-10",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026078322/0001628280-26-078322-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026078322/december2026dividend.htm"
+  },
+  {
+   "amount": 0.12,
+   "frequency": "quarterly",
+   "evidence": "announces that its Board of Directors has declared a regular quarterly cash dividend of $0.12 per share to holders of its common stock",
+   "id": "0001493152-26-056182",
+   "ticker": "BCAL",
+   "company": "California BanCorp \\ CA",
+   "date": "2026-12-10",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1795815/000149315226056182/0001493152-26-056182-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1795815/000149315226056182/ex99-1.htm"
+  },
+  {
+   "amount": 0.7,
+   "frequency": "quarterly",
+   "evidence": "DECLARES REGULAR QUARTERLY CASH DIVIDEND OF $0.70 PER COMMON SHARE",
+   "id": "0001104659-26-136248",
+   "ticker": "AGX",
+   "company": "ARGAN INC",
+   "date": "2026-12-10",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926136248/0001104659-26-136248-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926136248/agx-ex99d1.htm"
+  },
+  {
+   "amount": 0.3,
+   "frequency": "quarterly",
+   "evidence": "(Nasdaq: ADAM) (the \u201cCompany\u201d or \u201cAdamas\u201d) announced today that its Board of Directors (the \"Board\") declared a regular quarterly cash dividend of $0.30 per share on shares of its common stock for the quarter ending December 31, 2026.",
+   "id": "0001273685-26-000080",
+   "ticker": "ADAM",
+   "company": "ADAMAS TRUST, INC.",
+   "date": "2026-12-10",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1273685/000127368526000080/0001273685-26-000080-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1273685/000127368526000080/adamas-pressreleaseq42026d.htm"
   },
   {
    "amount": 0.56,
