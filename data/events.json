@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-13T14:37:50+00:00",
+ "generated_at": "2026-12-14T15:56:01+00:00",
  "source": "SEC EDGAR full-text search (8-K filings)",
  "window": {
   "start": "2025-10-25",
-  "end": "2026-12-13"
+  "end": "2026-12-14"
  },
  "events": [
   {
@@ -8142,6 +8142,17 @@
   }
  ],
  "declarations": [
+  {
+   "amount": 0.1,
+   "frequency": "quarterly",
+   "evidence": "In light of the Company\u2019s strong balance sheet and financial performance, the Company\u2019s board of directors declared a quarterly cash dividend of $0.10 per share of common stock payable to shareholders of record as of January 18, 2027.",
+   "id": "0001193125-26-495297",
+   "ticker": "IMMR",
+   "company": "IMMERSION CORP",
+   "date": "2026-12-14",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1058811/000119312526495297/0001193125-26-495297-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1058811/000119312526495297/immr-ex99_1.htm"
+  },
   {
    "amount": 0.16,
    "frequency": "monthly",
