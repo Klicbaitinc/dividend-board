@@ -1,11 +1,45 @@
 {
- "generated_at": "2026-12-14T15:56:01+00:00",
+ "generated_at": "2026-12-16T12:36:51+00:00",
  "source": "SEC EDGAR full-text search (8-K filings)",
  "window": {
   "start": "2025-10-25",
-  "end": "2026-12-14"
+  "end": "2026-12-16"
  },
  "events": [
+  {
+   "id": "0001193125-26-498453",
+   "ticker": "ABM",
+   "company": "ABM INDUSTRIES INC /DE/",
+   "date": "2026-12-16",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/0001193125-26-498453-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/abm-ex99_1.htm",
+   "form": "8-K",
+   "type": "raise",
+   "old_amount": 0.29,
+   "new_amount": 0.3225,
+   "pct_change": 11.21,
+   "frequency": "quarterly",
+   "confidence": "high",
+   "evidence": "After the quarter closed, ABM's Board of Directors approved a quarterly cash dividend of $0.3225 per common share, representing an 11% increase over the prior quarterly cash dividend of $0.29 per common share."
+  },
+  {
+   "id": "0000105132-26-000134",
+   "ticker": "WDFC",
+   "company": "WD 40 CO",
+   "date": "2026-12-15",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/105132/000010513226000134/0000105132-26-000134-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/105132/000010513226000134/ex991_fy2027dividends.htm",
+   "form": "8-K",
+   "type": "raise",
+   "old_amount": 1.02,
+   "new_amount": 1.07,
+   "pct_change": 4.9,
+   "frequency": "quarterly",
+   "confidence": "medium",
+   "evidence": "SAN DIEGO \u2013 December 9, 2026 \u2015 WD-40 Company (NASDAQ:WDFC) today announced that its board of directors declared on Wednesday, December 9, 2026, a quarterly dividend of $1.07 per share reflecting an increase of 5 percent compared to the previous quarter\u2019s dividend.",
+   "previous_filing_url": "https://www.sec.gov/Archives/edgar/data/105132/000010513226000086/0000105132-26-000086-index.htm",
+   "amount_note": "old amount from previous declaration filed 2026-10-21"
+  },
   {
    "id": "0001437749-26-039524",
    "ticker": "ALRS",
@@ -8142,6 +8176,105 @@
   }
  ],
  "declarations": [
+  {
+   "amount": 0.3225,
+   "frequency": "quarterly",
+   "evidence": "On December 16, 2026, the Company announced that the Board of Directors of the Company declared a quarterly dividend of $0.3225 per share, payable on February 1, 2027, to stockholders of record on January 14, 2027",
+   "id": "0001193125-26-498453",
+   "ticker": "ABM",
+   "company": "ABM INDUSTRIES INC /DE/",
+   "date": "2026-12-16",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/0001193125-26-498453-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/abm-20261216.htm"
+  },
+  {
+   "amount": 0.2,
+   "frequency": "quarterly",
+   "evidence": "(NYSE: WOR) board of directors today declared a quarterly dividend of $0.20 per share.",
+   "id": "0001193125-26-497549",
+   "ticker": "WOR",
+   "company": "WORTHINGTON ENTERPRISES, INC.",
+   "date": "2026-12-15",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/0001193125-26-497549-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/wor-ex99_2.htm"
+  },
+  {
+   "amount": 1.07,
+   "frequency": "quarterly",
+   "evidence": "SAN DIEGO \u2013 December 9, 2026 \u2015 WD-40 Company (NASDAQ:WDFC) today announced that its board of directors declared on Wednesday, December 9, 2026, a quarterly dividend of $1.07 per share reflecting an increase of 5 percent compared to the previous quarter\u2019s dividend.",
+   "id": "0000105132-26-000134",
+   "ticker": "WDFC",
+   "company": "WD 40 CO",
+   "date": "2026-12-15",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/105132/000010513226000134/0000105132-26-000134-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/105132/000010513226000134/ex991_fy2027dividends.htm"
+  },
+  {
+   "amount": 0.01,
+   "frequency": "quarterly",
+   "evidence": "Bethesda, MD, December 15, 2026 \u2013 Pebblebrook Hotel Trust (NYSE: PEB) (the \u201cCompany\u201d) today announced that its Board of Trustees has authorized, and the Company has declared, a quarterly cash dividend of $0.01 per common share of beneficial interest, to be paid on January 15, 2027, to shareholders of record as of December 31, 2026 (the \u201cRecord Date\u201d)",
+   "id": "0001474098-26-000078",
+   "ticker": "PEB",
+   "company": "Pebblebrook Hotel Trust",
+   "date": "2026-12-15",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1474098/000147409826000078/0001474098-26-000078-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1474098/000147409826000078/a121526divannouncementex-9.htm"
+  },
+  {
+   "amount": 0.19,
+   "frequency": "quarterly",
+   "evidence": "(\u201cthe Company\u201d) (NASDAQ: NEWT) announced that its Board of Directors declared a quarterly cash dividend of $0.19 per share on the Company\u2019s outstanding common stock.",
+   "id": "0001628280-26-079107",
+   "ticker": "NEWT",
+   "company": "NewtekOne, Inc.",
+   "date": "2026-12-15",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/0001628280-26-079107-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/a4q26dividendannouncemen.htm"
+  },
+  {
+   "amount": 0.89,
+   "frequency": null,
+   "evidence": "(NYSE: MSM) (\u201cMSC,\u201d \u201cMSC Industrial,\u201d the \u201cCompany,\u201d \u201cwe,\u201d \u201cus,\u201d or \u201cour\u201d), a leading North American distributor of a broad range of metalworking, maintenance, repair and operations (MRO), and production fastener and hardware products and services, today announced that its Board of Directors has declared a cash dividend of $0.89 per share.",
+   "id": "0001003078-26-000145",
+   "ticker": "MSM",
+   "company": "MSC INDUSTRIAL DIRECT CO INC",
+   "date": "2026-12-15",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1003078/000100307826000145/0001003078-26-000145-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1003078/000100307826000145/exhibit991regulardividend1.htm"
+  },
+  {
+   "amount": 0.25,
+   "frequency": "quarterly",
+   "evidence": "(NYSE: DCOM) (the \u201cCompany\u201d) announced that its Board of Directors declared a quarterly cash dividend of $0.25 per share of Common Stock, payable on January 25, 2027 to common stockholders of record as of January 19, 2027.",
+   "id": "0000846617-26-000058",
+   "ticker": "DCBG",
+   "company": "Dime Commercial Bancshares, Inc. /NY/",
+   "date": "2026-12-15",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/846617/000084661726000058/0000846617-26-000058-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/846617/000084661726000058/dcom-ex99d1.htm"
+  },
+  {
+   "amount": 0.46,
+   "frequency": "quarterly",
+   "evidence": "Camden National Corporation issued a press release on December 15, 2026, declaring a quarterly dividend of $0.46 per share payable on January 29, 2027 to its shareholders of record on January 15, 2027",
+   "id": "0000750686-26-000085",
+   "ticker": "CAC",
+   "company": "CAMDEN NATIONAL CORP",
+   "date": "2026-12-15",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/750686/000075068626000085/0000750686-26-000085-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/750686/000075068626000085/cac-20261215.htm"
+  },
+  {
+   "amount": 0.5,
+   "frequency": "quarterly",
+   "evidence": "The board of directors declared a quarterly cash dividend of $0.50 per share of outstanding common stock.",
+   "id": "0001193125-26-495937",
+   "ticker": "ORCL",
+   "company": "ORACLE CORP",
+   "date": "2026-12-14",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/0001193125-26-495937-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
+  },
   {
    "amount": 0.1,
    "frequency": "quarterly",
