@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16T12:36:51+00:00",
+ "generated_at": "2026-12-17T07:27:43+00:00",
  "source": "SEC EDGAR full-text search (8-K filings)",
  "window": {
   "start": "2025-10-25",
-  "end": "2026-12-16"
+  "end": "2026-12-17"
  },
  "events": [
   {
@@ -8176,6 +8176,39 @@
   }
  ],
  "declarations": [
+  {
+   "amount": 0.17,
+   "frequency": "quarterly",
+   "evidence": "(NASDAQ: WSBF) declared a regular quarterly cash dividend of $0.17 per common share.",
+   "id": "0001437749-26-040050",
+   "ticker": "WSBF",
+   "company": "Waterstone Financial, Inc.",
+   "date": "2026-12-16",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1569994/000143774926040050/0001437749-26-040050-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1569994/000143774926040050/ex_1055662.htm"
+  },
+  {
+   "amount": 0.63,
+   "frequency": null,
+   "evidence": "TERRE HAUTE, INDIANA - The directors of First Financial Corporation (NASDAQ: THFF) have declared a dividend of 63 cents per share payable on January 15, 2027, to shareholders of record at the close of business January 4, 2027.",
+   "id": "0000714562-26-000074",
+   "ticker": "THFF",
+   "company": "FIRST FINANCIAL CORP /IN/",
+   "date": "2026-12-16",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/714562/000071456226000074/0000714562-26-000074-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/714562/000071456226000074/thff-ex99d1.htm"
+  },
+  {
+   "amount": 0.43,
+   "frequency": null,
+   "evidence": "(NASDAQ:GSBC), the holding company for Great Southern Bank, declared a $0.43 per common share dividend for the fourth quarter of the calendar year ending December 31, 2026",
+   "id": "0001171843-26-008109",
+   "ticker": "GSBC",
+   "company": "GREAT SOUTHERN BANCORP, INC.",
+   "date": "2026-12-16",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/854560/000117184326008109/0001171843-26-008109-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/854560/000117184326008109/exh_991.htm"
+  },
   {
    "amount": 0.3225,
    "frequency": "quarterly",
