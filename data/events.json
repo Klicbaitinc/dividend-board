@@ -1,11 +1,28 @@
 {
- "generated_at": "2026-12-17T07:27:43+00:00",
+ "generated_at": "2026-12-18T06:51:30+00:00",
  "source": "SEC EDGAR full-text search (8-K filings)",
  "window": {
   "start": "2025-10-25",
-  "end": "2026-12-17"
+  "end": "2026-12-18"
  },
  "events": [
+  {
+   "id": "0001467373-26-000056",
+   "ticker": "ACN",
+   "company": "Accenture plc",
+   "date": "2026-12-17",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+   "form": "8-K",
+   "type": "raise",
+   "old_amount": 1.63,
+   "new_amount": 1.71,
+   "pct_change": 4.91,
+   "frequency": "quarterly",
+   "confidence": "medium",
+   "evidence": "This dividend, which is payable on February 12, 2027, represents a 5% increase over the quarterly dividend rate of $1.63 per share in fiscal 2026",
+   "amount_note": "new amount from the same filing's declaration"
+  },
   {
    "id": "0001193125-26-498453",
    "ticker": "ABM",
@@ -8176,6 +8193,94 @@
   }
  ],
  "declarations": [
+  {
+   "amount": 0.2,
+   "frequency": "quarterly",
+   "evidence": "Yesterday, our Board of Directors declared a quarterly dividend of $0.20 per share payable in March 2027",
+   "id": "0001193125-26-501372",
+   "ticker": "WOR",
+   "company": "WORTHINGTON ENTERPRISES, INC.",
+   "date": "2026-12-17",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526501372/0001193125-26-501372-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526501372/wor-ex99_1.htm"
+  },
+  {
+   "amount": 0.06,
+   "frequency": "quarterly",
+   "evidence": "On December 17, 2026, the Board of Directors of SR Bancorp, Inc. announced that it had declared a cash quarterly dividend of $0.06 per share.",
+   "id": "0000943374-26-000521",
+   "ticker": "SRBK",
+   "company": "SR Bancorp, Inc.",
+   "date": "2026-12-17",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1951276/000094337426000521/0000943374-26-000521-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1951276/000094337426000521/srbk-20261217.htm"
+  },
+  {
+   "amount": 0.33,
+   "frequency": "quarterly",
+   "evidence": "On December 17, 2026, Norwood Financial Corp announced that its Board of Directors had declared a quarterly cash dividend of $0.33 per share payable on February 1, 2027, to stockholders of record as of January 15, 2027.",
+   "id": "0001013272-26-000031",
+   "ticker": "NWFL",
+   "company": "NORWOOD FINANCIAL CORP",
+   "date": "2026-12-17",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1013272/000101327226000031/0001013272-26-000031-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1013272/000101327226000031/nwfl-20261217x8k.htm"
+  },
+  {
+   "amount": 0.15,
+   "frequency": "quarterly",
+   "evidence": "On December 17, 2026, Micron\u2019s Board of Directors declared a quarterly dividend of $0.15 per share, payable in cash on January 13, 2027, to shareholders of record as of the close of business on December 28, 2026",
+   "id": "0000723125-26-000042",
+   "ticker": "MU",
+   "company": "MICRON TECHNOLOGY INC",
+   "date": "2026-12-17",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/0000723125-26-000042-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+  },
+  {
+   "amount": 0.38,
+   "frequency": "quarterly",
+   "evidence": "DAMARISCOTTA, ME--(BUSINESS WIRE)--The First Bancorp (NASDAQ: FNLC), the parent company of First National Bank, today declared a quarterly cash dividend of 38 cents per share.",
+   "id": "0000765207-26-000121",
+   "ticker": "FNLC",
+   "company": "First Bancorp, Inc /ME/",
+   "date": "2026-12-17",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/765207/000076520726000121/0000765207-26-000121-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/765207/000076520726000121/a8-k20261217x99.htm"
+  },
+  {
+   "amount": 0.04,
+   "frequency": "quarterly",
+   "evidence": "Energy Services of America Corporation (the \u201cCompany\u201d) declared a quarterly cash dividend of $0.04 per common share payable",
+   "id": "0001104659-26-138014",
+   "ticker": "ESOA",
+   "company": "Energy Services of America CORP",
+   "date": "2026-12-17",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926138014/0001104659-26-138014-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926138014/tm2632142d1_8k.htm"
+  },
+  {
+   "amount": 0.26,
+   "frequency": null,
+   "evidence": "Community Bancorp. the parent company of Community National Bank, has declared a dividend of $0.26 per share payable February 1, 2027 to shareholders of record as of January 15, 2027",
+   "id": "0001654954-26-010632",
+   "ticker": "CMTV",
+   "company": "COMMUNITY BANCORP /VT",
+   "date": "2026-12-17",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/718413/000165495426010632/0001654954-26-010632-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/718413/000165495426010632/cmtv_ex991.htm"
+  },
+  {
+   "amount": 1.71,
+   "frequency": "quarterly",
+   "evidence": "Accenture plc has declared another quarterly cash dividend of $1.71 per share for shareholders of record at the close of business on January 13, 2027",
+   "id": "0001467373-26-000056",
+   "ticker": "ACN",
+   "company": "Accenture plc",
+   "date": "2026-12-17",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm"
+  },
   {
    "amount": 0.17,
    "frequency": "quarterly",
