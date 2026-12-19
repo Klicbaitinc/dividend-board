@@ -1,11 +1,27 @@
 {
- "generated_at": "2026-12-18T06:51:30+00:00",
+ "generated_at": "2026-12-19T06:34:47+00:00",
  "source": "SEC EDGAR full-text search (8-K filings)",
  "window": {
   "start": "2025-10-25",
-  "end": "2026-12-18"
+  "end": "2026-12-19"
  },
  "events": [
+  {
+   "id": "0000815097-26-000121",
+   "ticker": "CCL",
+   "company": "Carnival Corp Ltd.",
+   "date": "2026-12-18",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/0000815097-26-000121-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm",
+   "form": "8-K",
+   "type": "raise",
+   "old_amount": null,
+   "new_amount": null,
+   "pct_change": 33.0,
+   "frequency": "quarterly",
+   "confidence": "medium",
+   "evidence": "We also just announced a 33% increase in our quarterly dividend, furthering our commitment to return capital to shareholders.\u201d"
+  },
   {
    "id": "0001467373-26-000056",
    "ticker": "ACN",
@@ -8193,6 +8209,39 @@
   }
  ],
  "declarations": [
+  {
+   "amount": 0.2708333,
+   "frequency": "monthly",
+   "evidence": "(the \u201c Board \u201d) has declared a monthly cash dividend of $0.2708333 per share of the Company\u2019s outstanding 13.00%",
+   "id": "0001214659-26-015641",
+   "ticker": "GPUS",
+   "company": "Hyperscale Data, Inc.",
+   "date": "2026-12-18",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926015641/0001214659-26-015641-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926015641/ex99_1.htm"
+  },
+  {
+   "amount": 1.62,
+   "frequency": "quarterly",
+   "evidence": "Darden\u2019s Board of Directors declared a quarterly cash dividend of $1.62 per share on the Company\u2019s outstanding common stock.",
+   "id": "0000940944-26-000079",
+   "ticker": "DRI",
+   "company": "DARDEN RESTAURANTS INC",
+   "date": "2026-12-18",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/0000940944-26-000079-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/exhibit991-q2fy27.htm"
+  },
+  {
+   "amount": 0.03,
+   "frequency": "quarterly",
+   "evidence": "The Company also announced that its Board of Directors declared a quarterly cash dividend of $0.03 per share, payable January 15, 2027, to shareholders of record as of the close of business on December 30, 2026",
+   "id": "0001104659-26-139197",
+   "ticker": "CSPI",
+   "company": "CSP INC /MA/",
+   "date": "2026-12-18",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/356037/000110465926139197/0001104659-26-139197-index.htm",
+   "document_url": "https://www.sec.gov/Archives/edgar/data/356037/000110465926139197/cspi-ex99d1.htm"
+  },
   {
    "amount": 0.2,
    "frequency": "quarterly",
